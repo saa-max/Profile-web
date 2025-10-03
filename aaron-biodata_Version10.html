@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodata Aaron William Ham</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg,#7f7fd5,#86a8e7,#91eac9);
+            margin: 0;
+            padding: 0;
+            transition: background 0.5s;
+        }
+        .dark-mode {
+            background: linear-gradient(120deg,#232526,#414345 90%, #232526 100%);
+            color: #eafaf1;
+        }
+        .biodata-container {
+            background: rgba(255,255,255,0.95);
+            max-width: 420px;
+            margin: 48px auto;
+            padding: 28px 24px 20px 24px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+            text-align: center;
+            border: 2px solid #91eac9;
+            animation: fadeInUp 1.1s ease;
+            transition: background 0.5s, color 0.5s;
+        }
+        .dark-mode .biodata-container {
+            background: rgba(44,62,80,0.95);
+            color: #eafaf1;
+            border-color: #16a085;
+        }
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(40px);}
+            100% { opacity: 1; transform: translateY(0);}
+        }
+        h1 {
+            color: #2b5876;
+            margin-bottom: 18px;
+            letter-spacing: 2px;
+            animation: popIn 0.8s;
+        }
+        .dark-mode h1 {
+            color: #16a085;
+        }
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.8);}
+            100% { opacity: 1; transform: scale(1);}
+        }
+        .perkenalan {
+            background: #eafaf1;
+            color: #2b5876;
+            padding: 13px 18px;
+            border-radius: 10px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+            font-size: 1.08em;
+            text-align: left;
+            animation: fadeInUp 1.3s;
+        }
+        .dark-mode .perkenalan {
+            background: #232526;
+            color: #f9ca24;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        li {
+            margin-bottom: 12px;
+            text-align: left;
+            font-size: 1.07em;
+            padding: 8px 0 8px 10px;
+            border-left: 4px solid #86a8e7;
+            background: #f3faff;
+            border-radius: 6px;
+            animation: fadeInList 1.2s;
+            transition: background 0.5s, color 0.5s;
+        }
+        @keyframes fadeInList {
+            0% { opacity: 0; transform: translateX(-30px);}
+            100% { opacity: 1; transform: translateX(0);}
+        }
+        .dark-mode li {
+            border-left: 4px solid #16a085;
+            background: #2d2d2d;
+            color: #eafaf1;
+        }
+        .sosmed {
+            margin-top: 26px;
+            text-align: left;
+        }
+        .sosmed h3 {
+            color: #16a085;
+            margin-bottom: 12px;
+            font-size: 1.13em;
+            letter-spacing: 1px;
+            animation: popIn 0.7s;
+        }
+        .dark-mode .sosmed h3 {
+            color: #91eac9;
+        }
+        .sosmed ul li {
+            border-left: 4px solid #16a085;
+            background: #eafaf1;
+        }
+        .dark-mode .sosmed ul li {
+            background: #232526;
+            color: #eafaf1;
+        }
+        .sosmed a {
+            color: #e17055;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .sosmed a:hover {
+            color: #2980b9;
+        }
+        .dark-mode .sosmed a {
+            color: #f9ca24;
+        }
+        .btn-anim {
+            margin-top: 26px;
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+        }
+        .biodata-btn {
+            background: linear-gradient(90deg,#86a8e7 60%,#91eac9 100%);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 12px 25px;
+            font-size: 1em;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: 0 3px 8px rgba(44,62,80,0.13);
+            transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+            animation: btnPopIn 1.4s;
+        }
+        .biodata-btn:hover {
+            transform: scale(1.09);
+            box-shadow: 0 5px 16px rgba(44,62,80,0.18);
+            background: linear-gradient(90deg,#91eac9 60%,#86a8e7 100%);
+        }
+        .dark-mode .biodata-btn {
+            background: linear-gradient(90deg,#232526 60%,#16a085 100%);
+            color: #f3faff;
+        }
+        @keyframes btnPopIn {
+            0% { opacity: 0; transform: scale(0.7);}
+            100% { opacity: 1; transform: scale(1);}
+        }
+        .theme-switch {
+            position: absolute;
+            top: 22px;
+            right: 22px;
+        }
+        .theme-btn {
+            background: #16a085;
+            color: #fff;
+            border: none;
+            border-radius: 16px;
+            padding: 7px 20px;
+            cursor: pointer;
+            font-weight: 500;
+            box-shadow: 0 2px 6px rgba(44,62,80,0.15);
+            transition: background 0.2s;
+        }
+        .theme-btn:hover {
+            background: #2980b9;
+        }
+        .dark-mode .theme-btn {
+            background: #91eac9;
+            color: #232526;
+        }
+        /* Responsive design */
+        @media (max-width: 500px) {
+            .biodata-container {
+                max-width: 98vw;
+                padding: 16px 6vw;
+            }
+            .theme-switch {
+                position: static;
+                margin: 0 0 12px 0;
+                text-align: right;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="theme-switch">
+        <button class="theme-btn" onclick="toggleTheme()">Ganti Tema</button>
+    </div>
+    <div class="biodata-container">
+        <h1>Biodata Singkat</h1>
+        <div class="perkenalan">
+            Hai, perkenalkan nama saya Aaron William Ham, saya berada di jurusan Kimia dikarenakan pada waktu SMA saya tertarik pada Kimia.  
+            Pada waktu perkuliahan saya join organisasi Himpunan Mahasiswa Kimia.
+        </div>
+        <ul>
+            <li><strong>Nama:</strong> Aaron William Ham</li>
+            <li><strong>NIM:</strong> 241011010014</li>
+            <li><strong>Jurusan:</strong> Kimia</li>
+            <li><strong>Golongan Darah:</strong> B</li>
+        </ul>
+        <div class="sosmed">
+            <h3>Sosial Media</h3>
+            <ul>
+                <li><strong>Gmail:</strong> <a href="mailto:hamaaron7@gmail.com">hamaaron7@gmail.com</a></li>
+                <li><strong>Instagram:</strong> <a href="https://instagram.com/hamaaron7" target="_blank">@hamaaron7</a></li>
+            </ul>
+        </div>
+        <div class="btn-anim">
+            <button class="biodata-btn" onclick="alert('Halo, ini biodata Aaron William Ham!')">Tampilkan Pesan</button>
+            <button class="biodata-btn" onclick="window.open('https://instagram.com/hamaaron7','_blank')">Kunjungi Instagram</button>
+        </div>
+    </div>
+    <script>
+        // Tema Gelap/Terang
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
